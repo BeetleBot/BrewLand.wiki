@@ -1,4 +1,4 @@
-# Keybindings Reference
+# Keybindings(basic)
 
 The **Super (Windows)** key is the primary modifier for BrewLand.
 
