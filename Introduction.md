@@ -22,7 +22,7 @@ BrewLand is not just a Hyprland config; it's a collection of integrated tools:
 *   **Notifications**: [SwayNC](https://github.com/ErikReider/SwayNotificationCenter)
 *   **App Launcher & Menus**: [Rofi](https://github.com/davatorium/rofi) (Wayland fork)
 *   **Terminal**: [Kitty](https://sw.kovidgoyal.net/kitty/)
-*   **Wallpaper Engine**: [SWWW](https://github.com/L_as/swww)
+*   **Wallpaper Engine**: [awww](https://codeberg.org/LGFae/awww)
 *   **Theme Switcher**: Custom BrewLand bash scripts
 *   **Health Check**: `brewland-doctor.sh`
 
