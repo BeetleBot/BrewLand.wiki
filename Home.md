@@ -35,7 +35,6 @@ To get started, follow these guides:
 3.  [**Theming System**](https://github.com/BeetleBot/BrewLand/wiki/3.-Theming-System): How to customize and toggle themes.
 4.  [**Component Guides**](https://github.com/BeetleBot/BrewLand/wiki/4.-Components): Technical deep-dives into Hyprland, Waybar, and Rofi.
 5.  [**Utility Tools**](https://github.com/BeetleBot/BrewLand/wiki/5.-Utility-Tools): Documentation for the built-in helper scripts.
-6.  [**Troubleshooting**](https://github.com/BeetleBot/BrewLand/wiki/6.-Troubleshooting): Common fixes and FAQ.
 
 ---
 *Maintained by BeetleBot.*
